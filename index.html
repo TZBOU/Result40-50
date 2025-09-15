@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نتائج تقييم الهرمونات</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #ff6b6b 0%, #4ecdc4 50%, #45b7d1 100%);
+        }
+        
+        .card-shadow {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+        
+        .warning-glow {
+            box-shadow: 0 0 20px rgba(251, 191, 36, 0.3);
+        }
+    </style>
+</head>
+<body class="min-h-screen gradient-bg">
+    <div class="container mx-auto px-4 py-8">
+        <!-- Header -->
+        <div class="text-center mb-8">
+            <div class="inline-flex items-center justify-center w-20 h-20 bg-white rounded-full mb-4 card-shadow">
+                <svg class="w-10 h-10 text-purple-600" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                </svg>
+            </div>
+            <h1 class="text-3xl font-bold text-white mb-2">نتائج تقييم الهرمونات</h1>
+            <p class="text-white opacity-90">تقييم أولي لحالتك الهرمونية</p>
+        </div>
+
+        <!-- Results Card -->
+        <div class="max-w-2xl mx-auto">
+            <!-- Score Display -->
+            <div class="bg-white rounded-2xl p-8 mb-6 card-shadow">
+                <div class="text-center mb-6">
+                    <div class="inline-flex items-center justify-center w-32 h-32 bg-gradient-to-br from-orange-400 to-pink-500 rounded-full mb-4 warning-glow">
+                        <div class="text-center text-white">
+                            <div class="text-2xl font-bold">40-50</div>
+                            <div class="text-xs opacity-90">نقطة</div>
+                        </div>
+                    </div>
+                    <h2 class="text-2xl font-bold text-gray-800 mb-2">مجموع النقاط</h2>
+                    <div class="bg-gradient-to-r from-orange-50 to-pink-50 border border-orange-200 rounded-lg p-3">
+                        <p class="text-orange-800 font-medium">40 - 50 نقطة</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Warning Alert -->
+            <div class="bg-white rounded-2xl p-6 mb-6 card-shadow">
+                <div class="flex items-start space-x-4 space-x-reverse">
+                    <div class="flex-shrink-0">
+                        <div class="w-12 h-12 bg-gradient-to-br from-red-500 to-red-600 rounded-full flex items-center justify-center pulse-animation">
+                            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm3.5 6L12 10.5 8.5 8 7 9.5l3.5 3.5L7 16.5 8.5 18l3.5-3.5L15.5 18 17 16.5 13.5 13 17 9.5 15.5 8z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">اضطرابات هرمونية شديدة</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            توجد اضطرابات هرمونية شديدة تستدعي المتابعة
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Consultation Card -->
+            <div class="bg-gradient-to-r from-teal-500 to-blue-600 rounded-2xl p-6 text-white card-shadow">
+                <div class="text-center mb-6">
+                    <div class="inline-flex items-center justify-center w-16 h-16 bg-white bg-opacity-20 rounded-full mb-4">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">استشارة متخصصة</h3>
+                </div>
+                
+                <div class="bg-white bg-opacity-10 rounded-xl p-4 mb-6">
+                    <p class="text-sm leading-relaxed">
+                        إذا ما تريدين تتفاقم الخربطة الهرمونية عندج، احجزي استشارتج مع أخصائية التغذية ومدربة الهرمونات
+                    </p>
+                </div>
+
+                <div class="text-center mb-6">
+                    <h4 class="text-lg font-bold mb-2">تقى الكعبي</h4>
+                    <p class="text-purple-100 text-sm">أخصائية التغذية ومدربة الهرمونات</p>
+                </div>
+
+                <button onclick="contactSupport()" class="w-full bg-white text-teal-600 font-bold py-4 px-6 rounded-xl hover:bg-teal-50 transition-all duration-300 transform hover:scale-105">
+                    <div class="flex items-center justify-center space-x-2 space-x-reverse">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 14H4V8l8 5 8-5v10zm-8-7L4 6h16l-8 5z"/>
+                        </svg>
+                        <span>مراسلة فريق الدعم</span>
+                    </div>
+                </button>
+            </div>
+
+            <!-- Additional Info -->
+            <div class="bg-white rounded-2xl p-6 mt-6 card-shadow">
+                <h4 class="text-lg font-bold text-gray-800 mb-4">نصائح مهمة:</h4>
+                <div class="space-y-4">
+                    <div class="bg-gradient-to-r from-green-50 to-emerald-50 border border-green-200 rounded-lg p-4">
+                        <div class="flex items-start space-x-3 space-x-reverse">
+                            <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0">
+                                <span class="text-white text-sm">🥗</span>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-green-800 mb-1">التغذية المتوازنة</h5>
+                                <p class="text-green-700 text-sm">تناولي الخضروات الورقية، البروتين الصحي، والدهون المفيدة. تجنبي السكريات المصنعة والأطعمة المعالجة</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gradient-to-r from-blue-50 to-indigo-50 border border-blue-200 rounded-lg p-4">
+                        <div class="flex items-start space-x-3 space-x-reverse">
+                            <div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center flex-shrink-0">
+                                <span class="text-white text-sm">😴</span>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-blue-800 mb-1">النوم الصحي</h5>
+                                <p class="text-blue-700 text-sm">احرصي على النوم 7-9 ساعات يومياً في بيئة مظلمة وهادئة. تجنبي الشاشات قبل النوم بساعتين</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gradient-to-r from-orange-50 to-yellow-50 border border-orange-200 rounded-lg p-4">
+                        <div class="flex items-start space-x-3 space-x-reverse">
+                            <div class="w-8 h-8 bg-orange-500 rounded-full flex items-center justify-center flex-shrink-0">
+                                <span class="text-white text-sm">🏃‍♀️</span>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-orange-800 mb-1">النشاط البدني</h5>
+                                <p class="text-orange-700 text-sm">مارسي الرياضة المعتدلة 30 دقيقة يومياً. المشي، اليوغا، أو تمارين القوة تساعد في توازن الهرمونات</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gradient-to-r from-purple-50 to-pink-50 border border-purple-200 rounded-lg p-4">
+                        <div class="flex items-start space-x-3 space-x-reverse">
+                            <div class="w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center flex-shrink-0">
+                                <span class="text-white text-sm">🧘‍♀️</span>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-purple-800 mb-1">إدارة التوتر</h5>
+                                <p class="text-purple-700 text-sm">مارسي تقنيات الاسترخاء مثل التأمل والتنفس العميق. خصصي وقتاً للأنشطة التي تحبينها</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function contactSupport() {
+            // Create a modal for contact information
+            const modal = document.createElement('div');
+            modal.className = 'fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-4';
+            modal.innerHTML = `
+                <div class="bg-white rounded-2xl p-6 max-w-md w-full">
+                    <div class="text-center mb-4">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">تواصل مع فريق الدعم</h3>
+                        <p class="text-gray-600 text-sm">سيتم توجيهك لحجز استشارة مع تقى الكعبي</p>
+                    </div>
+                    
+                    <div class="space-y-3 mb-6">
+                        <div class="bg-blue-50 border border-blue-200 rounded-lg p-4 hover:bg-blue-100 transition-colors cursor-pointer" onclick="window.open('https://t.me/Nutri369', '_blank')">
+                            <div class="flex items-center justify-center space-x-3 space-x-reverse">
+                                <svg class="w-6 h-6 text-blue-600" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                                </svg>
+                                <span class="text-blue-800 font-medium">Telegram</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button onclick="closeModal()" class="w-full bg-gradient-to-r from-teal-500 to-blue-600 text-white font-bold py-3 px-4 rounded-xl hover:from-teal-600 hover:to-blue-700 transition-colors">
+                        إغلاق
+                    </button>
+                </div>
+            `;
+            
+            document.body.appendChild(modal);
+            
+            // Add click outside to close
+            modal.addEventListener('click', function(e) {
+                if (e.target === modal) {
+                    closeModal();
+                }
+            });
+        }
+        
+        function closeModal() {
+            const modal = document.querySelector('.fixed.inset-0');
+            if (modal) {
+                modal.remove();
+            }
+        }
+        
+        // Add some interactive animations
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.card-shadow');
+            cards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                
+                setTimeout(() => {
+                    card.style.transition = 'all 0.6s ease-out';
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, index * 200);
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97f8bce4801d52f4',t:'MTc1Nzk0NTc0NC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
